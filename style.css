@@ -1,0 +1,29 @@
+.navbar-brand{
+    color: #0d6efd;
+}
+
+.blue-bg {
+    background-color: #e7f1ff;
+}
+
+.footer {
+    background-color: #14244b;
+    color: white;
+    padding: 15px 0;
+    font-size: 0.9rem;
+}
+
+.footer a {
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background-color: #0050ff;
+    border-color: #0050ff;
+}
+
+.form-control,
+.form-select {
+    background-color: #f7faff;
+}
